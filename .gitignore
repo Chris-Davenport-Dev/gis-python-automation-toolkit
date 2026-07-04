@@ -179,3 +179,20 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+# ===== GIS / portfolio safety rules =====
+.env
+*.env
+credentials.json
+config.local.json
+*.sde
+*.ags
+*.sd
+*.sdraft
+*.aprx
+*.aprx~
+*.gdb/
+outputs/
+exports/
+temp/
+logs/
+out/
