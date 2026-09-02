@@ -26,10 +26,5 @@ python fuzzy_query_export.py
 ## Expected outputs
 - A new geodatabase table containing only the matched records, plus console output of the matched variants and generated WHERE clause
 
-## What was sanitized or generalized
-- Real user-profile paths replaced with `C:\GIS_Automation\sample_project\`
-- The production reference list (hundreds of real owner-name spellings) replaced with a short generic sample
-- Related CSV/Excel reporting variants of this script exist in the private version; this example shows the core pattern
-
 ## Related
 The ArcGIS Pro script tool version of this pattern (feature classes, tool parameters, exclusion lists) lives in [`tools/geodatabase_validation/fuzzy_owner_match_tool.py`](../geodatabase_validation/fuzzy_owner_match_tool.py).
